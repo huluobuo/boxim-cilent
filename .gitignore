@@ -1,0 +1,4 @@
+*.pyc
+boxim-im-master/
+.pytest_cache/
+cache/
